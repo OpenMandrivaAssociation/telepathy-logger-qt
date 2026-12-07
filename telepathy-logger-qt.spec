@@ -56,7 +56,7 @@ Development files (Headers etc.) for %{name}.
 
 %prep
 %setup -q
-ln -s %{_bindir}/python2 python
+ln -s %{_bindir}/python python
 export PATH=$(pwd):$PATH
 %cmake_kde5
 
