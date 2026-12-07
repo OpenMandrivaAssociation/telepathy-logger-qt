@@ -19,7 +19,6 @@ URL: https://kde.org/
 License: GPL
 Group: System/Libraries
 BuildRequires: cmake(ECM)
-BuildRequires: cmake(KF5Mime)
 BuildRequires: cmake(KF5KDELibs4Support)
 BuildRequires: cmake(Qt5Core)
 BuildRequires: cmake(Qt5Gui)
