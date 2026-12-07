@@ -59,6 +59,8 @@ Development files (Headers etc.) for %{name}.
 %setup -q
 ln -s %{_bindir}/python python
 export PATH=$(pwd):$PATH
+# telepathy-qt5 headers still use the register keyword, which C++17 rejects.
+export CXXFLAGS="${CXXFLAGS:-%{optflags}} -Wno-register"
 %cmake_kde5
 
 %build
